@@ -1,0 +1,28 @@
+# Core Framework
+flask>=3.0.0
+flask-cors>=4.0.0
+
+# Database
+sqlalchemy>=2.0.0
+psycopg2-binary
+
+# Computer Vision & AI
+opencv-python
+ultralytics
+torch
+torchvision
+numpy
+pillow
+
+# PDF & QR Generation
+fpdf
+qrcode
+
+# Communication
+twilio
+
+# Utilities
+numpy
+pandas
+python-dotenv
+requests
